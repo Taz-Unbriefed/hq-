@@ -3,7 +3,7 @@
  "company": "Taz Unbriefed",
  "summary": "How Taz Unbriefed runs its work: building Battle Rhythm, the structure app for veterans with ADHD, and the content brand that tells the story.",
  "repo": "Taz-Unbriefed/hq-",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "phases": [
   {
    "title": "Phase 0: Foundation",
@@ -31,7 +31,7 @@
    "due": "2026-12-20",
    "done": 0,
    "total": 9,
-   "status": "Not started"
+   "status": "Past due"
   },
   {
    "title": "Phase 4: Beta",
